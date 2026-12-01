@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "totalSentences": 366,
-    "totalDuration": 1232.22,
-    "convertedAt": "2026-11-26T18:54:42.079Z",
+    "totalSentences": 400,
+    "totalDuration": 1317.93,
+    "convertedAt": "2026-12-01T18:48:02.971Z",
     "hasPinyin": true
   },
   "sentences": [
@@ -20209,6 +20209,1448 @@
           "chars": "。",
           "startTime": 1231.85,
           "duration": 0.12
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "startTime": 1234.85,
+      "endTime": 1236.39,
+      "duration": 1.54,
+      "text": "喂,张红,是我。",
+      "characters": [
+        {
+          "chars": "喂",
+          "startTime": 1234.85,
+          "duration": 0.26,
+          "pinyin": "wèi"
+        },
+        {
+          "chars": ",",
+          "startTime": 1235.11,
+          "duration": 0.1
+        },
+        {
+          "chars": "张红",
+          "startTime": 1235.21,
+          "duration": 0.42,
+          "pinyin": "Zhāng Hóng"
+        },
+        {
+          "chars": ",",
+          "startTime": 1235.63,
+          "duration": 0.12
+        },
+        {
+          "chars": "是",
+          "startTime": 1235.75,
+          "duration": 0.14,
+          "pinyin": "shì"
+        },
+        {
+          "chars": "我",
+          "startTime": 1235.89,
+          "duration": 0.26,
+          "pinyin": "wǒ"
+        },
+        {
+          "chars": "。",
+          "startTime": 1236.15,
+          "duration": 0.11
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "startTime": 1236.95,
+      "endTime": 1239.28,
+      "duration": 2.33,
+      "text": "李军,你吃饭了吗?",
+      "characters": [
+        {
+          "chars": "李军",
+          "startTime": 1236.95,
+          "duration": 0.54,
+          "pinyin": "Lǐ Jūn"
+        },
+        {
+          "chars": ",",
+          "startTime": 1237.49,
+          "duration": 0.42
+        },
+        {
+          "chars": "你",
+          "startTime": 1237.91,
+          "duration": 0.18,
+          "pinyin": "nǐ"
+        },
+        {
+          "chars": "吃",
+          "startTime": 1238.09,
+          "duration": 0.16,
+          "pinyin": "chī"
+        },
+        {
+          "chars": "饭",
+          "startTime": 1238.25,
+          "duration": 0.22,
+          "pinyin": "fàn"
+        },
+        {
+          "chars": "了",
+          "startTime": 1238.47,
+          "duration": 0.1,
+          "pinyin": "le"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1238.57,
+          "duration": 0.36,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1238.93,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "id": 369,
+      "startTime": 1239.58,
+      "endTime": 1241.12,
+      "duration": 1.54,
+      "text": "还没呢",
+      "characters": [
+        {
+          "chars": "还",
+          "startTime": 1239.58,
+          "duration": 0.24,
+          "pinyin": "hái"
+        },
+        {
+          "chars": "没",
+          "startTime": 1239.82,
+          "duration": 0.22,
+          "pinyin": "méi"
+        },
+        {
+          "chars": "呢",
+          "startTime": 1240.04,
+          "duration": 0.64,
+          "pinyin": "ne"
+        }
+      ]
+    },
+    {
+      "id": 370,
+      "startTime": 1241.12,
+      "endTime": 1247.19,
+      "duration": 6.07,
+      "text": "刚打球回来,我想去食堂吃几两饺子,你去吗?",
+      "characters": [
+        {
+          "chars": "刚",
+          "startTime": 1241.12,
+          "duration": 0.34,
+          "pinyin": "gāng"
+        },
+        {
+          "chars": "打",
+          "startTime": 1241.46,
+          "duration": 0.28,
+          "pinyin": "dǎ"
+        },
+        {
+          "chars": "球",
+          "startTime": 1241.74,
+          "duration": 0.3,
+          "pinyin": "qiú"
+        },
+        {
+          "chars": "回来",
+          "startTime": 1242.04,
+          "duration": 0.5,
+          "pinyin": "huílai"
+        },
+        {
+          "chars": ",",
+          "startTime": 1242.54,
+          "duration": 0.52
+        },
+        {
+          "chars": "我",
+          "startTime": 1243.06,
+          "duration": 0.12,
+          "pinyin": "wǒ"
+        },
+        {
+          "chars": "想",
+          "startTime": 1243.18,
+          "duration": 0.28,
+          "pinyin": "xiǎng"
+        },
+        {
+          "chars": "去",
+          "startTime": 1243.46,
+          "duration": 0.3,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "食堂",
+          "startTime": 1243.76,
+          "duration": 0.58,
+          "pinyin": "shítáng"
+        },
+        {
+          "chars": "吃",
+          "startTime": 1244.34,
+          "duration": 0.18,
+          "pinyin": "chī"
+        },
+        {
+          "chars": "几",
+          "startTime": 1244.52,
+          "duration": 0.2,
+          "pinyin": "jǐ"
+        },
+        {
+          "chars": "两",
+          "startTime": 1244.72,
+          "duration": 0.2,
+          "pinyin": "liǎng"
+        },
+        {
+          "chars": "饺子",
+          "startTime": 1244.92,
+          "duration": 0.69,
+          "pinyin": "jiǎozi"
+        },
+        {
+          "chars": ",",
+          "startTime": 1245.61,
+          "duration": 0.45
+        },
+        {
+          "chars": "你",
+          "startTime": 1246.06,
+          "duration": 0.14,
+          "pinyin": "nǐ"
+        },
+        {
+          "chars": "去",
+          "startTime": 1246.2,
+          "duration": 0.22,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1246.42,
+          "duration": 0.26,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1246.68,
+          "duration": 0.09
+        }
+      ]
+    },
+    {
+      "id": 371,
+      "startTime": 1247.58,
+      "endTime": 1254.23,
+      "duration": 6.65,
+      "text": "不去了,今天是小美二十三岁生日,我们宿舍聚会。",
+      "characters": [
+        {
+          "chars": "不",
+          "startTime": 1247.58,
+          "duration": 0.28,
+          "pinyin": "bù"
+        },
+        {
+          "chars": "去",
+          "startTime": 1247.86,
+          "duration": 0.28,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "了",
+          "startTime": 1248.14,
+          "duration": 0.42,
+          "pinyin": "le"
+        },
+        {
+          "chars": ",",
+          "startTime": 1248.56,
+          "duration": 0.78
+        },
+        {
+          "chars": "今天",
+          "startTime": 1249.34,
+          "duration": 0.58,
+          "pinyin": "jīntiān"
+        },
+        {
+          "chars": "是",
+          "startTime": 1249.92,
+          "duration": 0.26,
+          "pinyin": "shì"
+        },
+        {
+          "chars": "小美",
+          "startTime": 1250.18,
+          "duration": 0.5
+        },
+        {
+          "chars": "二",
+          "startTime": 1250.68,
+          "duration": 0.22,
+          "pinyin": "èr"
+        },
+        {
+          "chars": "十",
+          "startTime": 1250.9,
+          "duration": 0.18,
+          "pinyin": "shí"
+        },
+        {
+          "chars": "三",
+          "startTime": 1251.08,
+          "duration": 0.2,
+          "pinyin": "sān"
+        },
+        {
+          "chars": "岁",
+          "startTime": 1251.28,
+          "duration": 0.22,
+          "pinyin": "suì"
+        },
+        {
+          "chars": "生日",
+          "startTime": 1251.5,
+          "duration": 0.56,
+          "pinyin": "shēngri"
+        },
+        {
+          "chars": ",",
+          "startTime": 1252.06,
+          "duration": 0.24
+        },
+        {
+          "chars": "我们",
+          "startTime": 1252.3,
+          "duration": 0.38,
+          "pinyin": "wǒmen"
+        },
+        {
+          "chars": "宿舍",
+          "startTime": 1252.68,
+          "duration": 0.42,
+          "pinyin": "sùshè"
+        },
+        {
+          "chars": "聚会",
+          "startTime": 1253.1,
+          "duration": 0.54
+        },
+        {
+          "chars": "。",
+          "startTime": 1253.64,
+          "duration": 0.21
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "startTime": 1254.5,
+      "endTime": 1255.67,
+      "duration": 1.17,
+      "text": "是吗?",
+      "characters": [
+        {
+          "chars": "是",
+          "startTime": 1254.5,
+          "duration": 0.3,
+          "pinyin": "shì"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1254.8,
+          "duration": 0.26,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1255.06,
+          "duration": 0.19
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "startTime": 1256.04,
+      "endTime": 1258.27,
+      "duration": 2.23,
+      "text": "那祝她生日快乐。",
+      "characters": [
+        {
+          "chars": "那",
+          "startTime": 1256.04,
+          "duration": 0.32,
+          "pinyin": "nà"
+        },
+        {
+          "chars": "祝",
+          "startTime": 1256.36,
+          "duration": 0.22,
+          "pinyin": "zhù"
+        },
+        {
+          "chars": "她",
+          "startTime": 1256.58,
+          "duration": 0.26,
+          "pinyin": "tā"
+        },
+        {
+          "chars": "生日",
+          "startTime": 1256.84,
+          "duration": 0.54,
+          "pinyin": "shēngri"
+        },
+        {
+          "chars": "快乐",
+          "startTime": 1257.38,
+          "duration": 0.5,
+          "pinyin": "kuàilè"
+        },
+        {
+          "chars": "。",
+          "startTime": 1257.88,
+          "duration": 0.23
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "startTime": 1258.58,
+      "endTime": 1261.57,
+      "duration": 2.99,
+      "text": "今天我们做了很多好吃的",
+      "characters": [
+        {
+          "chars": "今天",
+          "startTime": 1258.58,
+          "duration": 0.62,
+          "pinyin": "jīntiān"
+        },
+        {
+          "chars": "我们",
+          "startTime": 1259.2,
+          "duration": 0.44,
+          "pinyin": "wǒmen"
+        },
+        {
+          "chars": "做",
+          "startTime": 1259.64,
+          "duration": 0.18,
+          "pinyin": "zuò"
+        },
+        {
+          "chars": "了",
+          "startTime": 1259.82,
+          "duration": 0.18,
+          "pinyin": "le"
+        },
+        {
+          "chars": "很",
+          "startTime": 1260,
+          "duration": 0.4,
+          "pinyin": "hěn"
+        },
+        {
+          "chars": "多",
+          "startTime": 1260.4,
+          "duration": 0.44,
+          "pinyin": "duō"
+        },
+        {
+          "chars": "好吃",
+          "startTime": 1260.84,
+          "duration": 0.14,
+          "pinyin": "hǎo chī"
+        },
+        {
+          "chars": "的",
+          "startTime": 1260.98,
+          "duration": 0.31,
+          "pinyin": "de"
+        }
+      ]
+    },
+    {
+      "id": 375,
+      "startTime": 1262.02,
+      "endTime": 1264.18,
+      "duration": 2.16,
+      "text": "我已经吃了一碗面条",
+      "characters": [
+        {
+          "chars": "我",
+          "startTime": 1262.02,
+          "duration": 0.16,
+          "pinyin": "wǒ"
+        },
+        {
+          "chars": "已经",
+          "startTime": 1262.18,
+          "duration": 0.42,
+          "pinyin": "yǐ jīng"
+        },
+        {
+          "chars": "吃",
+          "startTime": 1262.6,
+          "duration": 0.16,
+          "pinyin": "chī"
+        },
+        {
+          "chars": "了",
+          "startTime": 1262.76,
+          "duration": 0.14,
+          "pinyin": "le"
+        },
+        {
+          "chars": "一",
+          "startTime": 1262.9,
+          "duration": 0.16,
+          "pinyin": "yī"
+        },
+        {
+          "chars": "碗",
+          "startTime": 1263.06,
+          "duration": 0.18,
+          "pinyin": "wǎn"
+        },
+        {
+          "chars": "面条",
+          "startTime": 1263.24,
+          "duration": 0.8,
+          "pinyin": "miàntiáo"
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "startTime": 1264.32,
+      "endTime": 1266.27,
+      "duration": 1.95,
+      "text": "还喝了一杯葡萄酒",
+      "characters": [
+        {
+          "chars": "还",
+          "startTime": 1264.32,
+          "duration": 0.24,
+          "pinyin": "hái"
+        },
+        {
+          "chars": "喝",
+          "startTime": 1264.56,
+          "duration": 0.14,
+          "pinyin": "hē"
+        },
+        {
+          "chars": "了",
+          "startTime": 1264.7,
+          "duration": 0.1,
+          "pinyin": "le"
+        },
+        {
+          "chars": "一",
+          "startTime": 1264.8,
+          "duration": 0.14,
+          "pinyin": "yī"
+        },
+        {
+          "chars": "杯",
+          "startTime": 1264.94,
+          "duration": 0.3,
+          "pinyin": "bēi"
+        },
+        {
+          "chars": "葡萄酒",
+          "startTime": 1265.24,
+          "duration": 0.83
+        }
+      ]
+    },
+    {
+      "id": 377,
+      "startTime": 1266.62,
+      "endTime": 1268.92,
+      "duration": 2.3,
+      "text": "现在吃冰激凌呢",
+      "characters": [
+        {
+          "chars": "现在",
+          "startTime": 1266.62,
+          "duration": 0.56,
+          "pinyin": "xiànzài"
+        },
+        {
+          "chars": "吃",
+          "startTime": 1267.18,
+          "duration": 0.32,
+          "pinyin": "chī"
+        },
+        {
+          "chars": "冰激凌",
+          "startTime": 1267.5,
+          "duration": 0.54
+        },
+        {
+          "chars": "呢",
+          "startTime": 1268.04,
+          "duration": 0.62,
+          "pinyin": "ne"
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "startTime": 1269.12,
+      "endTime": 1270.58,
+      "duration": 1.46,
+      "text": "你也来吧",
+      "characters": [
+        {
+          "chars": "你",
+          "startTime": 1269.12,
+          "duration": 0.2,
+          "pinyin": "nǐ"
+        },
+        {
+          "chars": "也",
+          "startTime": 1269.32,
+          "duration": 0.22,
+          "pinyin": "yě"
+        },
+        {
+          "chars": "来",
+          "startTime": 1269.54,
+          "duration": 0.24,
+          "pinyin": "lái"
+        },
+        {
+          "chars": "吧",
+          "startTime": 1269.78,
+          "duration": 0.62,
+          "pinyin": "ba"
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "startTime": 1271.12,
+      "endTime": 1272.92,
+      "duration": 1.8,
+      "text": "你们女生一起玩儿",
+      "characters": [
+        {
+          "chars": "你们",
+          "startTime": 1271.12,
+          "duration": 0.34,
+          "pinyin": "nǐmen"
+        },
+        {
+          "chars": "女生",
+          "startTime": 1271.46,
+          "duration": 0.42
+        },
+        {
+          "chars": "一起",
+          "startTime": 1271.88,
+          "duration": 0.42,
+          "pinyin": "yìqǐ"
+        },
+        {
+          "chars": "玩儿",
+          "startTime": 1272.3,
+          "duration": 0.48,
+          "pinyin": "wánr"
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "startTime": 1272.98,
+      "endTime": 1274.05,
+      "duration": 1.07,
+      "text": "我去干什么?",
+      "characters": [
+        {
+          "chars": "我",
+          "startTime": 1272.98,
+          "duration": 0.14,
+          "pinyin": "wǒ"
+        },
+        {
+          "chars": "去",
+          "startTime": 1273.12,
+          "duration": 0.14,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "干",
+          "startTime": 1273.26,
+          "duration": 0.16,
+          "pinyin": "gàn"
+        },
+        {
+          "chars": "什么",
+          "startTime": 1273.42,
+          "duration": 0.36,
+          "pinyin": "shénme"
+        },
+        {
+          "chars": "?",
+          "startTime": 1273.78,
+          "duration": 0.19
+        }
+      ]
+    },
+    {
+      "id": 381,
+      "startTime": 1274.28,
+      "endTime": 1277.07,
+      "duration": 2.79,
+      "text": "晚上你们还有别的安排吗?",
+      "characters": [
+        {
+          "chars": "晚上",
+          "startTime": 1274.28,
+          "duration": 0.6,
+          "pinyin": "wǎnshang"
+        },
+        {
+          "chars": "你们",
+          "startTime": 1274.88,
+          "duration": 0.36,
+          "pinyin": "nǐmen"
+        },
+        {
+          "chars": "还",
+          "startTime": 1275.24,
+          "duration": 0.18,
+          "pinyin": "hái"
+        },
+        {
+          "chars": "有",
+          "startTime": 1275.42,
+          "duration": 0.22,
+          "pinyin": "yǒu"
+        },
+        {
+          "chars": "别的",
+          "startTime": 1275.64,
+          "duration": 0.34,
+          "pinyin": "biéde"
+        },
+        {
+          "chars": "安排",
+          "startTime": 1275.98,
+          "duration": 0.34,
+          "pinyin": "ān pái"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1276.32,
+          "duration": 0.2,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1276.52,
+          "duration": 0.25
+        }
+      ]
+    },
+    {
+      "id": 382,
+      "startTime": 1277.55,
+      "endTime": 1280.98,
+      "duration": 3.43,
+      "text": "我们打算一起去唱卡拉OK",
+      "characters": [
+        {
+          "chars": "我们",
+          "startTime": 1277.55,
+          "duration": 0.32,
+          "pinyin": "wǒmen"
+        },
+        {
+          "chars": "打算",
+          "startTime": 1277.87,
+          "duration": 0.46,
+          "pinyin": "dǎsuan"
+        },
+        {
+          "chars": "一起",
+          "startTime": 1278.33,
+          "duration": 0.48,
+          "pinyin": "yìqǐ"
+        },
+        {
+          "chars": "去",
+          "startTime": 1278.81,
+          "duration": 0.24,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "唱",
+          "startTime": 1279.05,
+          "duration": 0.3,
+          "pinyin": "chàng"
+        },
+        {
+          "chars": "卡拉OK",
+          "startTime": 1279.35,
+          "duration": 1.24
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "startTime": 1281.42,
+      "endTime": 1282.32,
+      "duration": 0.9,
+      "text": "好好玩儿",
+      "characters": [
+        {
+          "chars": "好",
+          "startTime": 1281.42,
+          "duration": 0.14,
+          "pinyin": "hǎo"
+        },
+        {
+          "chars": "好",
+          "startTime": 1281.56,
+          "duration": 0.2,
+          "pinyin": "hǎo"
+        },
+        {
+          "chars": "玩儿",
+          "startTime": 1281.76,
+          "duration": 0.4,
+          "pinyin": "wánr"
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "startTime": 1282.35,
+      "endTime": 1283.55,
+      "duration": 1.2,
+      "text": "早一点儿回来",
+      "characters": [
+        {
+          "chars": "早",
+          "startTime": 1282.35,
+          "duration": 0.18,
+          "pinyin": "zǎo"
+        },
+        {
+          "chars": "一点儿",
+          "startTime": 1282.53,
+          "duration": 0.34,
+          "pinyin": "yìdiǎnr"
+        },
+        {
+          "chars": "回来",
+          "startTime": 1282.87,
+          "duration": 0.62,
+          "pinyin": "huílai"
+        }
+      ]
+    },
+    {
+      "id": 385,
+      "startTime": 1283.55,
+      "endTime": 1284.55,
+      "duration": 1,
+      "text": "别太晚了",
+      "characters": [
+        {
+          "chars": "别",
+          "startTime": 1283.55,
+          "duration": 0.18,
+          "pinyin": "bié"
+        },
+        {
+          "chars": "太",
+          "startTime": 1283.73,
+          "duration": 0.2,
+          "pinyin": "tài"
+        },
+        {
+          "chars": "晚",
+          "startTime": 1283.93,
+          "duration": 0.18,
+          "pinyin": "wǎn"
+        },
+        {
+          "chars": "了",
+          "startTime": 1284.11,
+          "duration": 0.29,
+          "pinyin": "le"
+        }
+      ]
+    },
+    {
+      "id": 386,
+      "startTime": 1284.93,
+      "endTime": 1286.2,
+      "duration": 1.27,
+      "text": "放心吧",
+      "characters": [
+        {
+          "chars": "放心",
+          "startTime": 1284.93,
+          "duration": 0.64
+        },
+        {
+          "chars": "吧",
+          "startTime": 1285.57,
+          "duration": 0.42,
+          "pinyin": "ba"
+        }
+      ]
+    },
+    {
+      "id": 387,
+      "startTime": 1286.49,
+      "endTime": 1287.56,
+      "duration": 1.07,
+      "text": "对了",
+      "characters": [
+        {
+          "chars": "对",
+          "startTime": 1286.49,
+          "duration": 0.22,
+          "pinyin": "duì"
+        },
+        {
+          "chars": "了",
+          "startTime": 1286.71,
+          "duration": 0.38,
+          "pinyin": "le"
+        }
+      ]
+    },
+    {
+      "id": 388,
+      "startTime": 1287.68,
+      "endTime": 1289.5,
+      "duration": 1.82,
+      "text": "明天又是周末了",
+      "characters": [
+        {
+          "chars": "明天",
+          "startTime": 1287.68,
+          "duration": 0.54,
+          "pinyin": "míngtiān"
+        },
+        {
+          "chars": "又",
+          "startTime": 1288.22,
+          "duration": 0.2,
+          "pinyin": "yòu"
+        },
+        {
+          "chars": "是",
+          "startTime": 1288.42,
+          "duration": 0.18,
+          "pinyin": "shì"
+        },
+        {
+          "chars": "周末",
+          "startTime": 1288.6,
+          "duration": 0.32,
+          "pinyin": "zhōu mò"
+        },
+        {
+          "chars": "了",
+          "startTime": 1288.92,
+          "duration": 0.48,
+          "pinyin": "le"
+        }
+      ]
+    },
+    {
+      "id": 389,
+      "startTime": 1289.55,
+      "endTime": 1290.7,
+      "duration": 1.15,
+      "text": "我们去哪儿玩儿?",
+      "characters": [
+        {
+          "chars": "我们",
+          "startTime": 1289.55,
+          "duration": 0.22,
+          "pinyin": "wǒmen"
+        },
+        {
+          "chars": "去",
+          "startTime": 1289.77,
+          "duration": 0.18,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "哪儿",
+          "startTime": 1289.95,
+          "duration": 0.2,
+          "pinyin": "nǎr"
+        },
+        {
+          "chars": "玩儿",
+          "startTime": 1290.15,
+          "duration": 0.26,
+          "pinyin": "wánr"
+        },
+        {
+          "chars": "?",
+          "startTime": 1290.41,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "id": 390,
+      "startTime": 1290.97,
+      "endTime": 1294.1,
+      "duration": 3.13,
+      "text": "听说美术馆的展览很不错",
+      "characters": [
+        {
+          "chars": "听说",
+          "startTime": 1290.97,
+          "duration": 0.56,
+          "pinyin": "tīng shuō"
+        },
+        {
+          "chars": "美术馆",
+          "startTime": 1291.53,
+          "duration": 0.66
+        },
+        {
+          "chars": "的",
+          "startTime": 1292.19,
+          "duration": 0.18,
+          "pinyin": "de"
+        },
+        {
+          "chars": "展览",
+          "startTime": 1292.37,
+          "duration": 0.44
+        },
+        {
+          "chars": "很",
+          "startTime": 1292.81,
+          "duration": 0.2,
+          "pinyin": "hěn"
+        },
+        {
+          "chars": "不错",
+          "startTime": 1293.01,
+          "duration": 0.64,
+          "pinyin": "bú cuò"
+        }
+      ]
+    },
+    {
+      "id": 391,
+      "startTime": 1294.15,
+      "endTime": 1295.82,
+      "duration": 1.67,
+      "text": "去看展览怎么样?",
+      "characters": [
+        {
+          "chars": "去",
+          "startTime": 1294.15,
+          "duration": 0.28,
+          "pinyin": "qù"
+        },
+        {
+          "chars": "看",
+          "startTime": 1294.43,
+          "duration": 0.2,
+          "pinyin": "kàn"
+        },
+        {
+          "chars": "展览怎",
+          "startTime": 1294.63,
+          "duration": 0.42
+        },
+        {
+          "chars": "么样",
+          "startTime": 1295.05,
+          "duration": 0.48
+        },
+        {
+          "chars": "?",
+          "startTime": 1295.53,
+          "duration": 0.14
+        }
+      ]
+    },
+    {
+      "id": 392,
+      "startTime": 1296.15,
+      "endTime": 1297.14,
+      "duration": 0.99,
+      "text": "好啊",
+      "characters": [
+        {
+          "chars": "好",
+          "startTime": 1296.15,
+          "duration": 0.24,
+          "pinyin": "hǎo"
+        },
+        {
+          "chars": "啊",
+          "startTime": 1296.39,
+          "duration": 0.5,
+          "pinyin": "à"
+        }
+      ]
+    },
+    {
+      "id": 393,
+      "startTime": 1297.22,
+      "endTime": 1298.18,
+      "duration": 0.96,
+      "text": "没意见",
+      "characters": [
+        {
+          "chars": "没",
+          "startTime": 1297.22,
+          "duration": 0.24,
+          "pinyin": "méi"
+        },
+        {
+          "chars": "意见",
+          "startTime": 1297.46,
+          "duration": 0.54
+        }
+      ]
+    },
+    {
+      "id": 394,
+      "startTime": 1298.58,
+      "endTime": 1301.42,
+      "duration": 2.84,
+      "text": "你吃了早饭来找我, 好吗?",
+      "characters": [
+        {
+          "chars": "你",
+          "startTime": 1298.58,
+          "duration": 0.22,
+          "pinyin": "nǐ"
+        },
+        {
+          "chars": "吃",
+          "startTime": 1298.8,
+          "duration": 0.2,
+          "pinyin": "chī"
+        },
+        {
+          "chars": "了",
+          "startTime": 1299,
+          "duration": 0.16,
+          "pinyin": "le"
+        },
+        {
+          "chars": "早饭",
+          "startTime": 1299.16,
+          "duration": 0.4,
+          "pinyin": "zǎo fàn"
+        },
+        {
+          "chars": "来",
+          "startTime": 1299.56,
+          "duration": 0.16,
+          "pinyin": "lái"
+        },
+        {
+          "chars": "找",
+          "startTime": 1299.72,
+          "duration": 0.3
+        },
+        {
+          "chars": "我",
+          "startTime": 1300.02,
+          "duration": 0.24,
+          "pinyin": "wǒ"
+        },
+        {
+          "chars": ", ",
+          "startTime": 1300.26,
+          "duration": 0.32
+        },
+        {
+          "chars": "好",
+          "startTime": 1300.58,
+          "duration": 0.18,
+          "pinyin": "hǎo"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1300.76,
+          "duration": 0.22,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1300.98,
+          "duration": 0.28
+        }
+      ]
+    },
+    {
+      "id": 395,
+      "startTime": 1301.85,
+      "endTime": 1307.22,
+      "duration": 5.37,
+      "text": "好,明天八点半,在你们宿舍门口见面,行吗?",
+      "characters": [
+        {
+          "chars": "好",
+          "startTime": 1301.85,
+          "duration": 0.42,
+          "pinyin": "hǎo"
+        },
+        {
+          "chars": ",",
+          "startTime": 1302.27,
+          "duration": 0.58
+        },
+        {
+          "chars": "明天",
+          "startTime": 1302.85,
+          "duration": 0.56,
+          "pinyin": "míngtiān"
+        },
+        {
+          "chars": "八",
+          "startTime": 1303.41,
+          "duration": 0.16,
+          "pinyin": "bā"
+        },
+        {
+          "chars": "点",
+          "startTime": 1303.57,
+          "duration": 0.2,
+          "pinyin": "diǎn"
+        },
+        {
+          "chars": "半",
+          "startTime": 1303.77,
+          "duration": 0.28,
+          "pinyin": "bàn"
+        },
+        {
+          "chars": ",",
+          "startTime": 1304.05,
+          "duration": 0.2
+        },
+        {
+          "chars": "在",
+          "startTime": 1304.25,
+          "duration": 0.16,
+          "pinyin": "zài"
+        },
+        {
+          "chars": "你们",
+          "startTime": 1304.41,
+          "duration": 0.4,
+          "pinyin": "nǐmen"
+        },
+        {
+          "chars": "宿舍",
+          "startTime": 1304.81,
+          "duration": 0.36,
+          "pinyin": "sùshè"
+        },
+        {
+          "chars": "门口",
+          "startTime": 1305.17,
+          "duration": 0.48
+        },
+        {
+          "chars": "见面",
+          "startTime": 1305.65,
+          "duration": 0.36
+        },
+        {
+          "chars": ",",
+          "startTime": 1306.01,
+          "duration": 0.26
+        },
+        {
+          "chars": "行",
+          "startTime": 1306.27,
+          "duration": 0.24,
+          "pinyin": "xíng"
+        },
+        {
+          "chars": "吗",
+          "startTime": 1306.51,
+          "duration": 0.28,
+          "pinyin": "ma"
+        },
+        {
+          "chars": "?",
+          "startTime": 1306.79,
+          "duration": 0.2
+        }
+      ]
+    },
+    {
+      "id": 396,
+      "startTime": 1307.92,
+      "endTime": 1308.75,
+      "duration": 0.83,
+      "text": "行",
+      "characters": [
+        {
+          "chars": "行",
+          "startTime": 1307.92,
+          "duration": 0.65,
+          "pinyin": "xíng"
+        }
+      ]
+    },
+    {
+      "id": 397,
+      "startTime": 1309.32,
+      "endTime": 1311.35,
+      "duration": 2.03,
+      "text": "那今晚你干什么?",
+      "characters": [
+        {
+          "chars": "那",
+          "startTime": 1309.32,
+          "duration": 0.26,
+          "pinyin": "nà"
+        },
+        {
+          "chars": "今晚",
+          "startTime": 1309.58,
+          "duration": 0.4
+        },
+        {
+          "chars": "你",
+          "startTime": 1309.98,
+          "duration": 0.28,
+          "pinyin": "nǐ"
+        },
+        {
+          "chars": "干",
+          "startTime": 1310.26,
+          "duration": 0.28,
+          "pinyin": "gàn"
+        },
+        {
+          "chars": "什么",
+          "startTime": 1310.54,
+          "duration": 0.32,
+          "pinyin": "shénme"
+        },
+        {
+          "chars": "?",
+          "startTime": 1310.86,
+          "duration": 0.11
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "startTime": 1311.72,
+      "endTime": 1314.29,
+      "duration": 2.57,
+      "text": "和同学上网聊天儿吧",
+      "characters": [
+        {
+          "chars": "和",
+          "startTime": 1311.72,
+          "duration": 0.32,
+          "pinyin": "hé"
+        },
+        {
+          "chars": "同学",
+          "startTime": 1312.04,
+          "duration": 0.58,
+          "pinyin": "tóngxué"
+        },
+        {
+          "chars": "上网",
+          "startTime": 1312.62,
+          "duration": 0.34,
+          "pinyin": "shàng wǎng"
+        },
+        {
+          "chars": "聊天儿",
+          "startTime": 1312.96,
+          "duration": 0.56,
+          "pinyin": "liáo tiānr"
+        },
+        {
+          "chars": "吧",
+          "startTime": 1313.52,
+          "duration": 0.39,
+          "pinyin": "ba"
+        }
+      ]
+    },
+    {
+      "id": 399,
+      "startTime": 1314.44,
+      "endTime": 1315.93,
+      "duration": 1.49,
+      "text": "明天见",
+      "characters": [
+        {
+          "chars": "明天",
+          "startTime": 1314.44,
+          "duration": 0.62,
+          "pinyin": "míngtiān"
+        },
+        {
+          "chars": "见",
+          "startTime": 1315.06,
+          "duration": 0.49,
+          "pinyin": "jiàn"
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "startTime": 1316.62,
+      "endTime": 1317.93,
+      "duration": 1.31,
+      "text": "明天见",
+      "characters": [
+        {
+          "chars": "明天",
+          "startTime": 1316.62,
+          "duration": 0.63,
+          "pinyin": "míngtiān"
+        },
+        {
+          "chars": "见",
+          "startTime": 1317.25,
+          "duration": 0.44,
+          "pinyin": "jiàn"
         }
       ]
     }
