@@ -1606,5 +1606,101 @@
     "meaning": "Semester",
     "pinyin": "xué qi",
     "audioSrc": ""
+  },
+  {
+    "id": "202",
+    "imageSrc": "",
+    "character": "小美",
+    "meaning": "Xiao Mei",
+    "pinyin": "Xiǎo Měi",
+    "audioSrc": ""
+  },
+  {
+    "id": "203",
+    "imageSrc": "",
+    "character": "聚会",
+    "meaning": "Get-together",
+    "pinyin": "jù huì",
+    "audioSrc": ""
+  },
+  {
+    "id": "204",
+    "imageSrc": "",
+    "character": "葡萄酒",
+    "meaning": "Wine",
+    "pinyin": "pú táo jiǔ",
+    "audioSrc": ""
+  },
+  {
+    "id": "205",
+    "imageSrc": "",
+    "character": "冰激凌",
+    "meaning": "Ice cream",
+    "pinyin": "bīng jī líng",
+    "audioSrc": ""
+  },
+  {
+    "id": "206",
+    "imageSrc": "",
+    "character": "女生",
+    "meaning": "Girls/Women",
+    "pinyin": "nǚ shēng",
+    "audioSrc": ""
+  },
+  {
+    "id": "207",
+    "imageSrc": "",
+    "character": "卡拉OK",
+    "meaning": "Karaoke",
+    "pinyin": "kǎ lā OK",
+    "audioSrc": ""
+  },
+  {
+    "id": "208",
+    "imageSrc": "",
+    "character": "放心",
+    "meaning": "Don't worry",
+    "pinyin": "fàng xīn",
+    "audioSrc": ""
+  },
+  {
+    "id": "209",
+    "imageSrc": "",
+    "character": "美术馆",
+    "meaning": "Art museum",
+    "pinyin": "měi shù guǎn",
+    "audioSrc": ""
+  },
+  {
+    "id": "210",
+    "imageSrc": "",
+    "character": "展览",
+    "meaning": "Exhibition",
+    "pinyin": "zhǎn lǎn",
+    "audioSrc": ""
+  },
+  {
+    "id": "211",
+    "imageSrc": "",
+    "character": "意见",
+    "meaning": "Opinion/Feedback",
+    "pinyin": "yì jiàn",
+    "audioSrc": ""
+  },
+  {
+    "id": "212",
+    "imageSrc": "",
+    "character": "见面",
+    "meaning": "Meeting up",
+    "pinyin": "jiàn miàn",
+    "audioSrc": ""
+  },
+  {
+    "id": "213",
+    "imageSrc": "",
+    "character": "今晚",
+    "meaning": "Tonight",
+    "pinyin": "jīn wǎn",
+    "audioSrc": ""
   }
 ]
