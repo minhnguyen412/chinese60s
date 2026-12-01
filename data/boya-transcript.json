@@ -2,7 +2,7 @@
   "metadata": {
     "totalSentences": 400,
     "totalDuration": 1317.93,
-    "convertedAt": "2026-12-01T19:15:19.455Z",
+    "convertedAt": "2026-12-01T19:59:54.857Z",
     "hasPinyin": true
   },
   "sentences": [
@@ -21495,9 +21495,16 @@
           "pinyin": "sùshè"
         },
         {
-          "chars": "门口",
+          "chars": "门",
           "startTime": 1305.17,
-          "duration": 0.48
+          "duration": 0.24,
+          "pinyin": "mén"
+        },
+        {
+          "chars": "口",
+          "startTime": 1305.41,
+          "duration": 0.24,
+          "pinyin": "kǒu"
         },
         {
           "chars": "见面",
