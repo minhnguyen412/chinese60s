@@ -2194,5 +2194,209 @@
     "title": "当然啦，我打算在中国学习两年了。",
     "english": "Of course! I plan to study in China for two years.",
     "vietnamese": "Tất nhiên rồi! Tôi dự định sẽ học ở Trung Quốc hai năm."
+  },
+  {
+    "id": 367,
+    "title": "喂,张红,是我。",
+    "english": "Hey, Zhang Hong—it’s me.",
+    "vietnamese": "Chào, Trương Hồng, là tớ đây."
+  },
+  {
+    "id": 368,
+    "title": "李军,你吃饭了吗?",
+    "english": "Li Jun, have you eaten?",
+    "vietnamese": "Lý Quân, cậu đã ăn cơm chưa?"
+  },
+  {
+    "id": 369,
+    "title": "还没呢",
+    "english": "Not yet.",
+    "vietnamese": "Vẫn chưa."
+  },
+  {
+    "id": 370,
+    "title": "刚打球回来,我想去食堂吃几两饺子,你去吗?",
+    "english": "I just got back from playing ball and was thinking of heading to the canteen for some dumplings—want to come along?",
+    "vietnamese": "Tớ vừa chơi bóng xong, đang định ghé căng tin ăn chút sủi cảo – cậu có muốn đi cùng không?"
+  },
+  {
+    "id": 371,
+    "title": "不去了,今天是小美二十三岁生日,我们宿舍聚会。",
+    "english": "I won't be going; it's Xiaomei's twenty-third birthday today, and we're having a get-together with our dorm mates.",
+    "vietnamese": "Tớ không đi đâu, hôm nay là sinh nhật 23 tuổi của Tiểu Mỹ, bọn tớ ở ký túc xá tổ chức tiệc."
+  },
+  {
+    "id": 372,
+    "title": "是吗?",
+    "english": "Really?",
+    "vietnamese": "Vậy sao?"
+  },
+  {
+    "id": 373,
+    "title": "那祝她生日快乐。",
+    "english": "Well, wish her a happy birthday.",
+    "vietnamese": "Vậy thì chúc cậu ấy sinh nhật vui vẻ."
+  },
+  {
+    "id": 374,
+    "title": "今天我们做了很多好吃的",
+    "english": "We made a lot of delicious food today.",
+    "vietnamese": "Hôm nay bọn tớ nấu rất nhiều món ngon."
+  },
+  {
+    "id": 375,
+    "title": "我已经吃了一碗面条",
+    "english": "I have already eaten a bowl of noodles.",
+    "vietnamese": "Tớ đã ăn một tô mì"
+  },
+  {
+    "id": 376,
+    "title": "还喝了一杯葡萄酒",
+    "english": "Also had a glass of wine",
+    "vietnamese": "Còn uống một ly rượu nho nữa"
+  },
+  {
+    "id": 377,
+    "title": "现在吃冰激凌呢",
+    "english": "I'm eating ice cream right now.",
+    "vietnamese": "Bây giờ thì tớ đang ăn kem."
+  },
+  {
+    "id": 378,
+    "title": "你也来吧",
+    "english": "You should come too.",
+    "vietnamese": "Cậu cũng tới đi."
+  },
+  {
+    "id": 379,
+    "title": "你们女生一起玩儿",
+    "english": "You girls hang out together",
+    "vietnamese": "Chỗ con gái các cậu chơi"
+  },
+  {
+    "id": 380,
+    "title": "我去干什么?",
+    "english": "What am I going there for?",
+    "vietnamese": "Tớ đến làm cái gì?"
+  },
+  {
+    "id": 381,
+    "title": "晚上你们还有别的安排吗?",
+    "english": "Do you have any other plans for this evening?",
+    "vietnamese": "Cậu còn kế hoạch gì khác tối nay không?"
+  },
+  {
+    "id": 382,
+    "title": "我们打算一起去唱卡拉OK",
+    "english": "We plan to go to karaoke together",
+    "vietnamese": "Bọn tớ định đi hát Karaoke cùng nhau"
+  },
+  {
+    "id": 383,
+    "title": "好好玩儿",
+    "english": "Have a great time!",
+    "vietnamese": "Đi chơi vui nhé!"
+  },
+  {
+    "id": 384,
+    "title": "早一点儿回来",
+    "english": "Come back a bit early!",
+    "vietnamese": "Về sớm một chút!"
+  },
+  {
+    "id": 385,
+    "title": "别太晚了!",
+    "english": "Don't be too late!",
+    "vietnamese": "Đừng trễ quá!"
+  },
+  {
+    "id": 386,
+    "title": "放心吧",
+    "english": "Rest assured!",
+    "vietnamese": "Yên tâm đi!"
+  },
+  {
+    "id": 387,
+    "title": "对了!",
+    "english": "By the way",
+    "vietnamese": "Đúng rồi!"
+  },
+  {
+    "id": 388,
+    "title": "明天又是周末了",
+    "english": "Tomorrow is the weekend again",
+    "vietnamese": "Ngày mai lại là cuối tuần rồi"
+  },
+  {
+    "id": 389,
+    "title": "我们去哪儿玩儿?",
+    "english": "Where shall we go for fun?",
+    "vietnamese": "Chúng ta đi chơi đâu đây?"
+  },
+  {
+    "id": 390,
+    "title": "听说美术馆的展览很不错",
+    "english": "I’ve heard the exhibition at the art museum is quite good.",
+    "vietnamese": "Nghe nói triễn lãm ở bảo tàng mỹ thuật hay lắm."
+  },
+  {
+    "id": 391,
+    "title": "去看展览怎么样?",
+    "english": "How about going to see an exhibition?",
+    "vietnamese": "Đi xem triển lãm thì thế nào?"
+  },
+  {
+    "id": 392,
+    "title": "好啊!",
+    "english": "Okay!",
+    "vietnamese": "Được thôi!"
+  },
+  {
+    "id": 393,
+    "title": "没意见!",
+    "english": "No objections!",
+    "vietnamese": "Không ý kiến!"
+  },
+  {
+    "id": 394,
+    "title": "你吃了早饭来找²我, 好吗?",
+    "english": "Can you come find me after you've had breakfast?",
+    "vietnamese": "Ăn sáng xong đến tìm tớ nhé, được không?"
+  },
+  {
+    "id": 395,
+    "title": "好,明天八点半,在你们宿舍门口见面,行吗?",
+    "english": "Alright, let’s meet at the entrance to your dorm at 8:30 tomorrow—does that work?",
+    "vietnamese": "Được rồi, ngày mai 8 giờ, gặp mặt trước cửa ký túc xá của cậu, được không?"
+  },
+  {
+    "id": 396,
+    "title": "行!",
+    "english": "Okay!",
+    "vietnamese": "Được!"
+  },
+  {
+    "id": 397,
+    "title": "那今晚你干什么?",
+    "english": "So, what are you doing tonight?",
+    "vietnamese": "Vậy tối nay cậu làm gì?"
+  },
+  {
+    "id": 398,
+    "title": "和同学上网聊天儿吧",
+    "english": "Chat online with classmates",
+    "vietnamese": "Lên mạng tám chuyện với bạn học"
+  },
+  {
+    "id": 399,
+    "title": "明天见!",
+    "english": "Goodbye!",
+    "vietnamese": "Tạm biệt!"
+  },
+  {
+    "id": 400,
+    "title": "明天见!",
+    "english": "Goodbye!",
+    "vietnamese": "Ngày mai gặp!"
   }
 ]
