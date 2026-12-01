@@ -2,7 +2,7 @@
   "metadata": {
     "totalSentences": 400,
     "totalDuration": 1317.93,
-    "convertedAt": "2026-12-01T18:48:02.971Z",
+    "convertedAt": "2026-12-01T19:11:33.047Z",
     "hasPinyin": true
   },
   "sentences": [
@@ -21287,14 +21287,15 @@
           "pinyin": "kàn"
         },
         {
-          "chars": "展览怎",
+          "chars": "展览",
           "startTime": 1294.63,
-          "duration": 0.42
+          "duration": 0.38
         },
         {
-          "chars": "么样",
-          "startTime": 1295.05,
-          "duration": 0.48
+          "chars": "怎么样",
+          "startTime": 1295.01,
+          "duration": 0.52,
+          "pinyin": "zěnmeyàng"
         },
         {
           "chars": "?",
@@ -21349,7 +21350,7 @@
       "startTime": 1298.58,
       "endTime": 1301.42,
       "duration": 2.84,
-      "text": "你吃了早饭来找我, 好吗?",
+      "text": "你吃了早饭来找²我, 好吗?",
       "characters": [
         {
           "chars": "你",
@@ -21382,9 +21383,10 @@
           "pinyin": "lái"
         },
         {
-          "chars": "找",
+          "chars": "找²",
           "startTime": 1299.72,
-          "duration": 0.3
+          "duration": 0.3,
+          "pinyin": "zhǎo"
         },
         {
           "chars": "我",
