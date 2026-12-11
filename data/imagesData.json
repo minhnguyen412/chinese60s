@@ -185,7 +185,7 @@
   },
   {
     "id": "24",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672810/%E4%BB%96%E5%A5%B9_ixxred.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/他她.png",
     "character": "他",
     "meaning": "He",
     "pinyin": "tā",
@@ -273,7 +273,7 @@
   },
   {
     "id": "35",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672818/%E5%AF%B9_kivn0g.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/对.png",
     "character": "对¹",
     "meaning": "Right; OK; Correct; True",
     "pinyin": "duì",
@@ -545,7 +545,7 @@
   },
   {
     "id": "69",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672818/%E5%AF%B9%E4%B8%8D%E8%B5%B7-%E6%B2%A1%E5%85%B3%E7%B3%BB_xwqhtn.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/对不起-没关系.png",
     "character": "对不起",
     "meaning": "I'm sorry; Excuse me",
     "pinyin": "duì bu qǐ",
@@ -553,9 +553,9 @@
   },
   {
     "id": "70",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672818/%E5%AF%B9%E4%B8%8D%E8%B5%B7-%E6%B2%A1%E5%85%B3%E7%B3%BB_xwqhtn.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/对不起-没关系.png",
     "character": "没关系",
-    "meaning": "Male",
+    "meaning": "No problem",
     "pinyin": "méi guānxi",
     "audioSrc": "https://img.chinese60s.com/audio-newword/b1-7/没关系.mp3"
   },
@@ -633,7 +633,7 @@
   },
   {
     "id": "80",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672829/%E8%B0%A2%E8%B0%A2-%E4%B8%8D%E5%AE%A2%E6%B0%94_tztr7m.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/谢谢-不客气.png",
     "character": "谢谢",
     "meaning": "to thank",
     "pinyin": "xièxie",
@@ -1241,7 +1241,7 @@
   },
   {
     "id": "156",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1738159625/%E5%A4%9A_ce42rq.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/多.png",
     "character": "多¹",
     "meaning": "many; a lot of",
     "pinyin": "duō",
@@ -1353,7 +1353,7 @@
   },
   {
     "id": "170",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1738159485/%E7%BB%99_ttmbtg.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/给.png",
     "character": "给¹",
     "meaning": "to give",
     "pinyin": "gěi",
@@ -1361,7 +1361,7 @@
   },
   {
     "id": "171",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1738159626/%E6%89%BE_1_kx7r6f.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/找(1).png",
     "character": "找¹",
     "meaning": "to give change",
     "pinyin": "zhǎo",
@@ -1545,7 +1545,7 @@
   },
   {
     "id": "194",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1739174875/%E6%89%BE_2_hav8l8.png",
+    "imageSrc": "https://img.chinese60s.com/images/b10/找(2).png",
     "character": "找²",
     "meaning": "to look for",
     "pinyin": "zhǎo",
@@ -1681,7 +1681,7 @@
   },
   {
     "id": "211",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672810/%E4%BB%96%E5%A5%B9_ixxred.png",
+    "imageSrc": "https://img.chinese60s.com/images/b1-7/他她.png",
     "character": "她",
     "meaning": "She",
     "pinyin": "tā",
@@ -1937,7 +1937,7 @@
   },
   {
     "id": "243",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1740386280/%E7%BB%99_hprhyj.png",
+    "imageSrc": "https://img.chinese60s.com/images/b12/给.png",
     "character": "给²",
     "meaning": "to; for - <a href='grammar.html#grammar-9'>More</a>",
     "pinyin": "gěi",
@@ -1977,7 +1977,7 @@
   },
   {
     "id": "248",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741078386/%E6%B2%A1%E6%9C%89_hydam3.gif",
+    "imageSrc": "https://img.chinese60s.com/images/b13/没有.gif",
     "character": "没",
     "meaning": "have not; not yet; did not",
     "pinyin": "méi",
@@ -2017,7 +2017,7 @@
   },
   {
     "id": "253",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741079082/%E9%BB%91_momhv3.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/黑.png",
     "character": "黑",
     "meaning": "black",
     "pinyin": "hēi",
@@ -2057,7 +2057,7 @@
   },
   {
     "id": "258",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741078987/%E4%B8%AD%E8%8D%AF_nvraka.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/中药.png",
     "character": "中药",
     "meaning": "Chinese medicine",
     "pinyin": "zhōngyào",
@@ -2113,7 +2113,7 @@
   },
   {
     "id": "265",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741078800/%E6%8A%8A_f4cboe.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/把.png",
     "character": "把",
     "meaning": "(a classifier used for a tool with a handle)",
     "pinyin": "bǎ",
@@ -2145,7 +2145,7 @@
   },
   {
     "id": "269",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741078721/%E9%A6%99%E6%B0%B4_l8wpia.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/香水.png",
     "character": "香水",
     "meaning": "perfume",
     "pinyin": "xiāngshuǐ",
@@ -2185,7 +2185,7 @@
   },
   {
     "id": "274",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1741078502/%E5%85%89%E7%9B%98_yb1rhw.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/光盘.png",
     "character": "光盘",
     "meaning": "CD; VCD; DVD",
     "pinyin": "guāngpán",
@@ -2265,7 +2265,7 @@
   },
   {
     "id": "284",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1742351247/%E6%9C%89%E4%B8%80%E7%82%B9%E5%84%BF-min_x87bis.png",
+    "imageSrc": "https://img.chinese60s.com/images/b14/有一点儿-min.png",
     "character": "有（一）点儿",
     "meaning": "a little; slightly",
     "pinyin": "yǒu (yì) diǎnr",
@@ -2489,7 +2489,7 @@
   },
   {
     "id": "312",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1743044907/%E5%A4%9A-min_rrbmu6.png",
+    "imageSrc": "https://img.chinese60s.com/images/b15/多-min.png",
     "character": "多²",
     "meaning": "(used after a number) more; over; odd",
     "pinyin": "duō",
@@ -2545,7 +2545,7 @@
   },
   {
     "id": "319",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1744211162/%E5%B8%B8%E5%B8%B8-min_fmkuk1.png",
+    "imageSrc": "https://img.chinese60s.com/images/b16/常常-min.png",
     "character": "常",
     "meaning": "often; usually; frequently",
     "pinyin": "cháng",
@@ -2617,7 +2617,7 @@
   },
   {
     "id": "328",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1744211162/%E6%80%BB%E6%98%AF-min_vfww3o.png",
+    "imageSrc": "https://img.chinese60s.com/images/b16/总是-min.png",
     "character": "总",
     "meaning": "always",
     "pinyin": "zǒng",
@@ -2913,7 +2913,7 @@
   },
   {
     "id": "365",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1752648100/%E9%97%A8-min_xo7a2a.png",
+    "imageSrc": "https://img.chinese60s.com/images/b17/门-min.png",
     "character": "门²",
     "meaning": "(a classifier for subjects in school)",
     "pinyin": "mén",
@@ -3041,7 +3041,7 @@
   },
   {
     "id": "381",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1752984630/%E6%8A%A5-min_kbwstj.png",
+    "imageSrc": "https://img.chinese60s.com/images/b18/报-min.png",
     "character": "报纸",
     "meaning": "newspaper",
     "pinyin": "bàozhǐ",
@@ -3233,7 +3233,7 @@
   },
   {
     "id": "405",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1742351248/%E7%82%B9%E5%84%BF-min_oztjut.png",
+    "imageSrc": "https://img.chinese60s.com/images/b15/小-min.png",
     "character": "一点儿",
     "meaning": "a bit; a little",
     "pinyin": "yìdiǎnr",
@@ -3393,7 +3393,7 @@
   },
   {
     "id": "425",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1756797894/%E5%A4%9A-min_zz01ka.png",
+    "imageSrc": "https://img.chinese60s.com/images/b20/多-min.png",
     "character": "多³",
     "meaning": "(used in question) how; to what extent",
     "pinyin": "duō",
@@ -3441,7 +3441,7 @@
   },
   {
     "id": "431",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1756797894/%E5%8F%B7-min_yntj2b.png",
+    "imageSrc": "https://img.chinese60s.com/images/b20/号-min.png",
     "character": "号²",
     "meaning": "date in a month",
     "pinyin": "hào",
@@ -3513,7 +3513,7 @@
   },
   {
     "id": "440",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1744211171/%E6%97%B6%E5%80%99-min_evv5dh.png",
+    "imageSrc": "https://img.chinese60s.com/images/b16/时候-min.png",
     "character": "时间",
     "meaning": "time",
     "pinyin": "shíjiān",
@@ -3521,7 +3521,7 @@
   },
   {
     "id": "441",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1734672808/%E4%B8%AD%E5%8D%88_x92kat.png",
+    "imageSrc": "https://img.chinese60s.com/images/b14/好久-min.png",
     "character": "点",
     "meaning": "o'clock",
     "pinyin": "diǎn",
@@ -3529,7 +3529,7 @@
   },
   {
     "id": "442",
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1744211172/%E7%8E%B0%E5%9C%A8-min_qhz4a4.png",
+    "imageSrc": "https://img.chinese60s.com/images/b14/好久-min.png",
     "character": "点钟",
     "meaning": "o'clock",
     "pinyin": "diǎn zhōng",
@@ -3577,7 +3577,7 @@
   },
   {
     "id": 448,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1738568493/%E4%B8%8A%E5%8D%88_tvoei1.png",
+    "imageSrc": "https://img.chinese60s.com/images/b9/上午.png",
     "character": "早上",
     "pinyin": "zǎo shang",
     "meaning": "morning",
@@ -3657,7 +3657,7 @@
   },
   {
     "id": 458,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981226/%E5%88%86_bhh86c.png",
+    "imageSrc": "https://img.chinese60s.com/images/b21/分.png",
     "character": "分钟",
     "pinyin": "fēn zhōng",
     "meaning": "minute",
@@ -3761,7 +3761,7 @@
   },
   {
     "id": 471,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981228/%E5%B9%B4%E7%BA%AA_zljois.png",
+    "imageSrc": "https://img.chinese60s.com/images/b25/水平.png",
     "character": "年级",
     "pinyin": "nián jí",
     "meaning": "grade",
@@ -3969,7 +3969,7 @@
   },
   {
     "id": 497,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981287/%E5%AF%B9_fivc0w.png",
+    "imageSrc": "https://img.chinese60s.com/images/b22/对.png",
     "character": "对²",
     "meaning": "with regard to; concerning; to",
     "pinyin": "duì",
@@ -4705,7 +4705,7 @@
   },
   {
     "id": 589,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772982386/%E8%99%BD%E7%84%B6_e7co4x.png",
+    "imageSrc": "https://img.chinese60s.com/images/b17/想-min.png",
     "character": "看²",
     "meaning": "consider; judge",
     "pinyin": "kàn",
@@ -4713,7 +4713,7 @@
   },
   {
     "id": 590,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981335/%E5%88%B0_mspniz.png",
+    "imageSrc": "https://img.chinese60s.com/images/b23/到.png",
     "character": "为",
     "meaning": "for; for the sake of",
     "pinyin": "wèi",
@@ -4745,7 +4745,7 @@
   },
   {
     "id": 594,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981255/%E9%94%BB%E7%82%BC_whvm2s.png",
+    "imageSrc": "https://img.chinese60s.com/images/b17/体育-min.png",
     "character": "运动",
     "meaning": "to do exercises",
     "pinyin": "yùn dòng",
@@ -4753,7 +4753,7 @@
   },
   {
     "id": 595,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772982353/%E6%97%81%E8%BE%B9_xfxt5s.png",
+    "imageSrc": "https://img.chinese60s.com/images/b20/就-min.png",
     "character": "跑步",
     "meaning": "to run; to jog",
     "pinyin": "pǎo bù",
@@ -4761,7 +4761,7 @@
   },
   {
     "id": 596,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1756797895/%E5%B0%B1-min_nwgfpw.png",
+    "imageSrc": "https://img.chinese60s.com/images/b20/就-min.png",
     "character": "跑",
     "meaning": "to run",
     "pinyin": "pǎo",
@@ -4785,7 +4785,7 @@
   },
   {
     "id": 599,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1742351247/%E5%88%9A-min_rwxdtd.png",
+    "imageSrc": "https://img.chinese60s.com/images/b14/刚-min.png",
     "character": "刚才",
     "meaning": "just now",
     "pinyin": "gāng cái",
@@ -4793,7 +4793,7 @@
   },
   {
     "id": 600,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1755824082/%E5%8F%AF%E4%BB%A5-min_lfbgfm.png",
+    "imageSrc": "https://img.chinese60s.com/images/b19/可以-min.png",
     "character": "可以",
     "meaning": "pretty good; not bad; passable",
     "pinyin": "kě yǐ",
@@ -4825,7 +4825,7 @@
   },
   {
     "id": 604,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981255/%E7%9D%A1%E8%A7%89_ysesdq.png",
+    "imageSrc": "https://img.chinese60s.com/images/b21/睡觉.png",
     "character": "睡",
     "pinyin": "shuì",
     "meaning": "to sleep",
@@ -4833,7 +4833,7 @@
   },
   {
     "id": 605,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981255/%E8%B5%B7%E5%BA%8A_yncx4z.png",
+    "imageSrc": "https://img.chinese60s.com/images/b21/起床.png",
     "character": "起",
     "pinyin": "qǐ",
     "meaning": "to get up",
@@ -4881,7 +4881,7 @@
   },
   {
     "id": 611,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981596/%E6%89%93%E7%94%B5%E8%AF%9D_k3srfy.png",
+    "imageSrc": "https://img.chinese60s.com/images/b26/喂.png",
     "character": "打²",
     "meaning": "to make (a phone call)",
     "pinyin": "dǎ (打电话)",
@@ -4937,7 +4937,7 @@
   },
   {
     "id": 618,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1755824083/%E5%8F%88-min_lhuv6h.png",
+    "imageSrc": "https://img.chinese60s.com/images/b24/再.png",
     "character": "又",
     "meaning": "again",
     "pinyin": "yòu",
@@ -5161,7 +5161,7 @@
   },
   {
     "id": 646,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1749659965/%E5%87%BA%E6%9D%A5-min_tygfc2.png",
+    "imageSrc": "https://img.chinese60s.com/images/b13/里.png",
     "character": "出来²",
     "meaning": "to come into sight; to materialize",
     "pinyin": "chū lai",
@@ -5169,7 +5169,7 @@
   },
   {
     "id": 647,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981682/%E5%BE%97_x9kaco.png",
+    "imageSrc": "https://img.chinese60s.com/images/b27/得.png",
     "character": "得²",
     "meaning": "to suffer from",
     "pinyin": "dé",
@@ -5193,7 +5193,7 @@
   },
   {
     "id": 650,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772981676/%E5%BC%80_%E8%8D%AF_bmorud.png",
+    "imageSrc": "https://img.chinese60s.com/images/b27/开 (药).png",
     "character": "开药",
     "meaning": "to prescribe (medicine)",
     "pinyin": "kāi yào",
@@ -5385,7 +5385,7 @@
   },
   {
     "id": 674,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772982331/%E5%B9%B3%E6%96%B9%E7%B1%B3_iyhxdf.png",
+    "imageSrc": "https://img.chinese60s.com/images/b28/平方米.png",
     "character": "平(方)米",
     "meaning": "square metre",
     "pinyin": "píng (fāng) mǐ",
@@ -5409,7 +5409,7 @@
   },
   {
     "id": 677,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772982386/%E8%99%BD%E7%84%B6_e7co4x.png",
+    "imageSrc": "https://img.chinese60s.com/images/b26/哎.png",
     "character": "还是²",
     "meaning": "had better",
     "pinyin": "hái shi",
@@ -5537,7 +5537,7 @@
   },
   {
     "id": 693,
-    "imageSrc": "https://res.cloudinary.com/dndwvsqib/image/upload/v1772982377/%E7%AB%99_sxnt9k.png",
+    "imageSrc": "https://img.chinese60s.com/images/b28/站.png",
     "character": "车站",
     "meaning": "station; bus stop",
     "pinyin": "chē zhàn",
