@@ -5775,7 +5775,7 @@
           "answer": "https://img.chinese60s.com/images/b17/课-min.png"
         }
       ],
-      "words": ["https://img.chinese60s.com/images/b1-7/工作.png", "https://res.cloudinary.com/dndwvsqib/image/upload/v1741331687/renewal-min_agqrjl.png", "https://img.chinese60s.com/images/b17/课-min.png"]
+      "words": ["https://img.chinese60s.com/images/b1-7/工作.png", "https://img.chinese60s.com/images/b18/青年-min.png", "https://img.chinese60s.com/images/b17/课-min.png"]
     },
     {
       "id": 324,
@@ -6060,7 +6060,7 @@
     },
     {
       "id": 340,
-      "audio": "https://res.cloudinary.com/dndwvsqib/video/upload/v1752984323/%E9%9D%92%E5%B9%B4_rt94zu.mp3",
+      "audio": "https://img.chinese60s.com/audio-newword/b18/青年.mp3",
       "sentence": "青年： ___ ",
       "blanks": [
         {
@@ -11456,7 +11456,7 @@
     },
     {
       "id": 596,
-      "audio": "https://res.cloudinary.com/dndwvsqib/video/upload/v1786332921/460_daiihr.mp3",
+      "audio": "https://img.chinese60s.com/audio-sentences/b27/460.mp3",
       "sentence": "Don't be sad anymore. ___ ___ ___ 。",
       "blanks": [
         {
