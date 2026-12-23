@@ -632,6 +632,41 @@
     @media (max-width: 480px) {
       .scripts-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     }
+    /* ── PRODUCT PROMO ── */
+.promo-card {
+  display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: center;
+  background: var(--yellow-pale); border: var(--border-thick); border-radius: 24px;
+  box-shadow: var(--shadow-lg); padding: 24px; margin-bottom: 40px;
+}
+.promo-cover {
+  display: block; aspect-ratio: 1 / 1.414; overflow: hidden;
+  border: var(--border-thick); border-radius: 14px; box-shadow: var(--shadow-sm);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.promo-cover:hover { transform: translate(-2px,-3px); box-shadow: 6px 6px 0 var(--black); }
+.promo-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.promo-tag {
+  display: inline-block; background: var(--lavender); border: var(--border); border-radius: 50px;
+  padding: 4px 14px; font-weight: 700; font-size: 0.85rem;
+  box-shadow: 2px 2px 0 var(--black); margin-bottom: 12px;
+}
+.promo-info h3 { font-size: 1.6rem; font-weight: 700; margin-bottom: 12px; line-height: 1.3; }
+.promo-info ul { list-style: none; display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.promo-info li { font-size: 0.98rem; line-height: 1.5; }
+.promo-info .tagline { font-weight: 700; margin-bottom: 8px; }
+.promo-info .desc { color: #555; margin-bottom: 18px; line-height: 1.5; }
+.promo-buy {
+  display: inline-block; background: var(--green); color: white;
+  border: var(--border-thick); border-radius: 50px; padding: 10px 28px;
+  font-weight: 700; font-size: 1rem; box-shadow: var(--shadow-sm);
+  text-decoration: none; transition: transform 0.12s, box-shadow 0.12s;
+}
+.promo-buy:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--black); background: var(--green-dark); }
+
+@media (max-width: 768px) {
+  .promo-card { grid-template-columns: 1fr; padding: 18px; }
+  .promo-cover { max-width: 260px; margin: 0 auto; }
+}
   </style>
 </head>
 <body>
@@ -766,6 +801,26 @@
   <!-- Main Content -->
   <main>
     <div class="content-section">
+      <!-- PRODUCT PROMO: Vocabulary and Expression -->
+      <div class="promo-card">
+        <a class="promo-cover" href="https://maxfilms.gumroad.com/l/vocab-expression-chinese60s" target="_blank">
+          <img src="https://img.chinese60s.com/Homepage/book-cover.png" alt="Chinese60s Vocabulary and Expression">
+        </a>
+        <div class="promo-info">
+          <span class="promo-tag">📘 Digital Product</span>
+          <h3>Chinese60s Vocabulary and Expression</h3>
+          <p class="tagline">✨ What's Inside?</p>
+          <ul>
+            <li>📚 <strong>Themed Vocabulary:</strong> Learn useful Chinese words and expressions organized by everyday topics and real-life situations.</li>
+            <li>🎨 <strong>Beautiful Visuals:</strong> Colorful and engaging illustrations help you understand and remember new vocabulary more easily.</li>
+            <li>💬 <strong>Practical Expressions:</strong> Discover natural Chinese expressions that you can actually use in daily conversations.</li>
+            <li>✏️ <strong>Writing Practice:</strong> Reinforce your learning by writing Chinese characters, words and expressions yourself.</li>
+          </ul>
+          <p class="tagline">Learn it. Write it. Remember it. Use it.</p>
+          <p class="desc">Make Chinese learning a little more visual, practical and enjoyable with Chinese60s!</p>
+          <a class="promo-buy" href="https://maxfilms.gumroad.com/l/vocab-expression-chinese60s" target="_blank">🛒 Buy Now</a>
+        </div>
+      </div>
       <div class="section-header">
         <span class="section-badge">🎓 初级 · BEGINNER · HSK 1–2</span>
         <span class="section-sub">Start here if you're new to Mandarin</span>
